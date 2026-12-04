@@ -20,6 +20,8 @@ services:
     ports:
       - "80:80"
       - "443:443"
+      # Only mahocore.tuf.com, for the agent worker user (ai-rules AIR-208); loopback only.
+      - "127.0.0.1:8443:8443"
     networks:
       - backend
     depends_on:
